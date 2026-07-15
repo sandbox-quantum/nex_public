@@ -1,0 +1,36 @@
+{
+  "title": "NEQ ATM Switching for Relative Binding Free Energies",
+  "description": "Minimal, standalone reproduction of the nonequilibrium (NEQ) Alchemical Transfer Method (ATM) relative binding free energy workflow accompanying the Nonequilibrium Chimeric Switching (NEX) paper.",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Pitman, Mary",
+      "orcid": "0000-0002-2613-5769",
+      "affiliation": "SandboxAQ"
+    },
+    {
+      "name": "Sood, Amogh",
+      "orcid": "0000-0002-4404-3710",
+      "affiliation": "SandboxAQ"
+    },
+    {
+      "name": "Rufa, Dominic",
+      "orcid": "0000-0003-0930-9445",
+      "affiliation": "SandboxAQ"
+    },
+    {
+      "name": "Huntington, Lee",
+      "orcid": "0000-0001-7324-3204",
+      "affiliation": "SandboxAQ"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.26434/chemrxiv.15001585/v2",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

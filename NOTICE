@@ -1,0 +1,28 @@
+NEX: NEQ ATM Switching for Relative Binding Free Energies
+Copyright 2026 SandboxAQ
+
+This product includes software developed at SandboxAQ.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+this software except in compliance with the License. You may obtain a copy of
+the License in the accompanying LICENSE file or at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
+
+---------------------------------------------------------------------------
+
+Third-party data:
+
+The contents of the data/ directory include benchmark inputs and results
+derived from publicly available relative binding free energy benchmark sets
+(TYK2, CDK2, JNK1). See data/README.md for provenance, upstream sources, and
+attribution requirements for these datasets.
+
+
+Supporting code for the publication "Nonequilibrium Chimeric Switching (NEX)
+Stabilizes Binding Free Energy Calculations Across Chemical Space" (SandboxAQ).

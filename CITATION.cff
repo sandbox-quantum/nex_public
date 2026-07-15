@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the accompanying paper."
+title: "NEQ ATM Switching for Relative Binding Free Energies"
+abstract: "Minimal, standalone reproduction of the nonequilibrium (NEQ) Alchemical Transfer Method (ATM) relative binding free energy workflow accompanying the Nonequilibrium Chimeric Switching (NEX) paper."
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Pitman
+    given-names: Mary
+    orcid: "https://orcid.org/0000-0002-2613-5769"
+    affiliation: SandboxAQ
+  - family-names: Sood
+    given-names: Amogh
+    orcid: "https://orcid.org/0000-0002-4404-3710"
+    affiliation: SandboxAQ
+  - family-names: Rufa
+    given-names: Dominic
+    orcid: "https://orcid.org/0000-0003-0930-9445"
+    affiliation: SandboxAQ
+  - family-names: Huntington
+    given-names: Lee
+    orcid: "https://orcid.org/0000-0001-7324-3204"
+    affiliation: SandboxAQ
+preferred-citation:
+  type: article
+  title: "Nonequilibrium Chimeric Switching (NEX) Stabilizes Binding Free Energy Calculations Across Chemical Space"
+  authors:
+    - family-names: Pitman
+      given-names: Mary
+      orcid: "https://orcid.org/0000-0002-2613-5769"
+    - family-names: Sood
+      given-names: Amogh
+      orcid: "https://orcid.org/0000-0002-4404-3710"
+    - family-names: Rufa
+      given-names: Dominic
+      orcid: "https://orcid.org/0000-0003-0930-9445"
+    - family-names: Huntington
+      given-names: Lee
+      orcid: "https://orcid.org/0000-0001-7324-3204"
+  year: 2026
+  journal: ChemRxiv
+  doi: "10.26434/chemrxiv.15001585/v2"
+  url: "https://doi.org/10.26434/chemrxiv.15001585/v2"
