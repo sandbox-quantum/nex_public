@@ -1,5 +1,7 @@
 # NEQ ATM Switching for Relative Binding Free Energies
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21384320.svg)](https://doi.org/10.5281/zenodo.21384320)
+
 Minimal, standalone reproduction of the nonequilibrium (NEQ) Alchemical Transfer Method (ATM) relative binding free energy workflow. This repository accompanies the publication and demonstrates end-to-end:
 
 1. **NEQ switching** — equilibrium sampling at endstates and an intermediate, followed by nonequilibrium driving in four directions
